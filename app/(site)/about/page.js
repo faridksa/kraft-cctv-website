@@ -24,7 +24,7 @@ export default async function About() {
         </div>
       </section>
       <section className="section section--tight"><div className="container"><WhyStrip items={c.whyUs} /></div></section>
-      <section className="section section--navy">
+      <section className="section section--dark">
         <div className="container"><Heading title="How we work" /><Process steps={c.process} /></div>
       </section>
       <CtaBand business={c.business} />

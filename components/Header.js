@@ -72,10 +72,10 @@ export default function Header({ business, services }) {
             ) : (
               <Link key={item.href} href={item.href} className={active(item.href) ? 'is-active' : ''}>{item.label}</Link>
             )))}
-            <Link href="/free-site-survey" className="btn btn--orange nav__cta">Free Site Survey <Icon name="arrow" size={17} /></Link>
+            <Link href="/free-site-survey" className="btn btn--accent nav__cta">Free Site Survey <Icon name="arrow" size={17} /></Link>
           </nav>
 
-          <Link href="/free-site-survey" className="btn btn--orange header__cta"><Icon name="calendar" size={17} />Free Site Survey<Icon name="arrow" size={17} /></Link>
+          <Link href="/free-site-survey" className="btn btn--accent header__cta"><Icon name="calendar" size={17} />Free Site Survey<Icon name="arrow" size={17} /></Link>
           <a href={telHref(business.phone)} className="header__call" aria-label={`Call ${business.phone}`}><Icon name="phone" size={20} /></a>
           <button type="button" className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}><Icon name={open ? 'close' : 'menu'} size={24} /></button>
         </div>

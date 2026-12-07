@@ -1,7 +1,7 @@
 import './globals.css';
 import { getContent } from '@/lib/store';
 
-export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#0b2a4a' };
+export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#0f1b2d' };
 
 export async function generateMetadata() {
   const { business } = await getContent();

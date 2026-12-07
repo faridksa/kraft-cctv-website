@@ -32,7 +32,10 @@ export default function Footer({ business, services, areas }) {
             <li><Link href="/free-site-survey">Free Site Survey</Link></li>
             <li><Link href="/contact">Contact Us</Link></li>
           </ul>
-          <h3 className="footer__sub">Service Areas</h3>
+        </div>
+
+        <div>
+          <h3>Service Areas</h3>
           <ul>{areas.map((a) => <li key={a.slug}><Link href={`/areas/${a.slug}`}>CCTV in {a.name}</Link></li>)}</ul>
         </div>
 
@@ -43,7 +46,7 @@ export default function Footer({ business, services, areas }) {
           <span><Icon name="pin" size={17} />{business.address}</span>
           <span><Icon name="clock" size={17} />{business.hours}</span>
           <div className="footer__actions">
-            <a href={telHref(business.phone)} className="btn btn--orange"><Icon name="phone" size={17} />Call Now</a>
+            <a href={telHref(business.phone)} className="btn btn--accent"><Icon name="phone" size={17} />Call Now</a>
             <a href={waHref(business.whatsapp, `Hello ${business.name}, I need a security solution.`)} target="_blank" rel="noopener noreferrer" className="btn btn--wa"><WhatsAppIcon size={18} />WhatsApp</a>
           </div>
         </div>

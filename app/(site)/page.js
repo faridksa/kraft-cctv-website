@@ -21,7 +21,7 @@ export default async function Home() {
             <h1>{hero.line1} <em>{hero.highlight}</em> {hero.line2}</h1>
             <p>{hero.text}</p>
             <div className="hero__actions">
-              <Link href="/free-site-survey" className="btn btn--orange"><Icon name="calendar" size={19} />Get Free Site Survey<Icon name="arrow" size={18} /></Link>
+              <Link href="/free-site-survey" className="btn btn--accent"><Icon name="calendar" size={19} />Get Free Site Survey<Icon name="arrow" size={18} /></Link>
               <a href={telHref(business.phone)} className="btn btn--ghost"><Icon name="phone" size={19} />Call Now</a>
             </div>
             <ul className="hero__points">{hero.points.map((p) => <li key={p}><Icon name="check" size={16} />{p}</li>)}</ul>
@@ -43,7 +43,7 @@ export default async function Home() {
 
       <section className="section section--tight"><div className="container"><WhyStrip items={c.whyUs} /></div></section>
 
-      <section className="section section--navy">
+      <section className="section section--dark">
         <div className="container">
           <Heading kicker="How we work" title="A clear installation process" text="You know what happens at every step, before any work starts." />
           <Process steps={c.process} />

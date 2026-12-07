@@ -9,6 +9,7 @@ Next.js website, hosted on Vercel. No database and no login: the site is edited 
 | Add project photos | Open `public/images/projects/` → **Add file → Upload files** → Commit. File name = caption, e.g. `residential-society--mira-road.jpg` |
 | Change phone, WhatsApp, email, address, hours | Open `lib/content.js` → pencil icon → edit `business` → Commit |
 | Change services, FAQs, areas, brands, banner text | Same file, `lib/content.js` |
+| Change the long text on a service page | `lib/serviceDetails.js` |
 | Add a customer review (real, with permission) | `lib/content.js` → `testimonials: [{ name: 'Name', role: 'Area', text: 'Review' }]` |
 | Replace a service photo | Upload a file with the same name into `public/images/` |
 

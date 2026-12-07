@@ -22,7 +22,7 @@ export default async function Projects() {
               <figure className="tile" key={p.title + p.image} data-reveal><img src={p.image} alt={p.title} loading="lazy" /><figcaption>{p.title}{p.location && <small>{p.location}</small>}</figcaption></figure>
             ))}
           </div>
-          <p className="center"><Link href="/free-site-survey" className="btn btn--orange">Plan your project</Link></p>
+          <p className="center"><Link href="/free-site-survey" className="btn btn--accent">Plan your project</Link></p>
         </div>
       </section>
       <CtaBand business={c.business} />

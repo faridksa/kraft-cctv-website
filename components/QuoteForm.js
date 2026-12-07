@@ -65,7 +65,7 @@ export default function QuoteForm({ services, whatsapp, email = '', compact = fa
       {/* Honeypot: people never see this field, form-filling bots do. */}
       <input className="form__hp" tabIndex={-1} autoComplete="off" value={form.company} onChange={set('company')} aria-hidden="true" name="company" />
       {error && <p className="form__error" role="alert">{error}</p>}
-      <button type="submit" className="btn btn--orange form__wide">
+      <button type="submit" className="btn btn--accent form__wide">
         Request Quote <Icon name="arrow" size={18} />
       </button>
       <p className="form__note form__wide">We use your details only to reply to this request. See our <Link href="/legal/privacy-policy">Privacy Policy</Link>.</p>

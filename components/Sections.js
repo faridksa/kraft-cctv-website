@@ -93,7 +93,7 @@ export function CtaBand({ business, title = 'Need a security system you can rely
       <div className="container cta__in" data-reveal>
         <div><h2>{title}</h2><p>{text}</p></div>
         <div className="cta__actions">
-          <Link href="/free-site-survey" className="btn btn--orange">Free Site Survey <Icon name="arrow" size={18} /></Link>
+          <Link href="/free-site-survey" className="btn btn--accent">Free Site Survey <Icon name="arrow" size={18} /></Link>
           <a href={telHref(business.phone)} className="btn btn--ghost"><Icon name="phone" size={18} />{business.phone}</a>
           <a href={waHref(business.whatsapp, `Hello ${business.name}, I would like a quote.`)} target="_blank" rel="noopener noreferrer" className="btn btn--wa"><WhatsAppIcon size={18} />WhatsApp</a>
         </div>

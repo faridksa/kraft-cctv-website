@@ -13,7 +13,7 @@ export default async function Services() {
     <>
       <PageHero title="Our Services" text="Surveillance, access and automation, with installation and support from one local team." crumbs={[['Services']]} image="/images/cctv.jpg" />
       <section className="section"><div className="container"><ServiceGrid services={c.services} /></div></section>
-      <section className="section section--navy">
+      <section className="section section--dark">
         <div className="container"><Heading kicker="How we work" title="From survey to support" /><Process steps={c.process} /></div>
       </section>
       <CtaBand business={c.business} />

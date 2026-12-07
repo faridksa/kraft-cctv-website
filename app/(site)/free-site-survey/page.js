@@ -24,12 +24,12 @@ export default async function Survey() {
               <ul className="checks">
                 {['We walk the site with you', 'Note entry points and blind spots', 'Check power, cabling and internet', 'Discuss your budget and priorities', 'Send a written quotation'].map((t) => <li key={t}><Icon name="check" size={18} />{t}</li>)}
               </ul>
-              <a href={telHref(c.business.phone)} className="btn btn--navy"><Icon name="phone" size={18} />{c.business.phone}</a>
+              <a href={telHref(c.business.phone)} className="btn btn--dark"><Icon name="phone" size={18} />{c.business.phone}</a>
             </div>
           </aside>
         </div>
       </section>
-      <section className="section section--navy"><div className="container"><Heading title="After the survey" /><Process steps={c.process} /></div></section>
+      <section className="section section--dark"><div className="container"><Heading title="After the survey" /><Process steps={c.process} /></div></section>
     </>
   );
 }
