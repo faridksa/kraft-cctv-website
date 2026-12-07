@@ -1,0 +1,8 @@
+Upload your project photos in THIS folder (JPG, PNG or WebP).
+The file name becomes the caption on the website:
+
+  residential-society--mira-road.jpg   ->  Residential Society / Mira Road
+  commercial-office.jpg                ->  Commercial Office
+
+Put a number first to choose the order: 01-shop-showroom--borivali.jpg
+Keep each photo under 500 KB if you can, landscape shape looks best.
