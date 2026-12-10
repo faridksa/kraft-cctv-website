@@ -18,3 +18,5 @@ Free-licence photos used as placeholders. Replace them with your own work photos
 - `school.jpg`: School University — Aaron Burden — cc0 — https://stocksnap.io/photo/school-university-BB76EYQM84
 - `warehouse.jpg`: Free warehouse shop — unknown — cc0 — https://www.rawpixel.com/image/5915267/free-warehouse-shop-public-domain-cc0-photo
 - `doors.jpg`: File:Dülmen, Stadtbücherei -- 2021 -- 5306.jpg — Dietmar Rabich — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Stadtb%C3%BCcherei_--_2021_--_5306.jpg
+
+smart-home.jpg, accessories.jpg, pos.jpg, it.jpg, intercom.jpg brands/*.jpg, logo.png and logo-light.png are cut from the company's own poster (low resolution; replace with originals when available). Brand logos belong to their owners.

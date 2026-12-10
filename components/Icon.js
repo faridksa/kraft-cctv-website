@@ -1,5 +1,10 @@
 // One small icon set, drawn here so no icon library is needed.
 const P = {
+  home: 'M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6',
+  plug: 'M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4',
+  receipt: 'M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6',
+  network: 'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4',
+  intercom: 'M7 3h10v18H7zM12 9.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM10 14h4M10 17h4',
   camera: 'M3 7h13a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1zm14 3 5-3v8l-5-3M7 19h6M10 15v4',
   recorder: 'M3 8h18v8H3zM7 12h.01M11 12h6',
   fingerprint: 'M12 11v3a6 6 0 0 1-1.5 4M8 11a4 4 0 0 1 8 0v2a12 12 0 0 1-.8 5M5 12v-1a7 7 0 0 1 14 0v3M8.5 14.5A8 8 0 0 1 7 18M4 8a9 9 0 0 1 16 0',

@@ -10,6 +10,9 @@ const securityHeaders = [
 const nextConfig = {
   poweredByHeader: false,
   turbopack: { root: import.meta.dirname },
+  async redirects() {
+    return [{ source: '/services/dvr-nvr-remote-monitoring', destination: '/services/cctv-camera-installation', permanent: true }];
+  },
   async headers() {
     return [
       { source: '/:path*', headers: securityHeaders },

@@ -65,7 +65,8 @@ export default async function Home() {
         <section className="section section--soft section--tight">
           <div className="container">
             <Heading title="Brands We Work With" />
-            <ul className="brands" data-reveal>{c.brands.map((b) => <li key={b}>{b}</li>)}</ul>
+            <ul className="brands" data-reveal>{c.brands.map((b) => <li key={b.name}><img src={b.logo} alt={b.name} loading="lazy" /></li>)}</ul>
+            <p className="center brands__more">and more trusted brands…</p>
           </div>
         </section>
       )}

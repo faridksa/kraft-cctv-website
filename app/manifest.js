@@ -1,6 +1,6 @@
 export default function manifest() {
   return {
-    name: 'KRAFT CCTV',
+    name: 'KRAFT Enterprises',
     short_name: 'KRAFT',
     description: 'CCTV and security solutions',
     start_url: '/',

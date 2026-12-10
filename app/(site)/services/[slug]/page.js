@@ -39,7 +39,7 @@ export default async function ServicePage({ params }) {
       <section className="section">
         <div className="container detail">
           <div>
-            <img className="detail__img" src={service.image} alt={service.title} data-reveal />
+            <img className={`detail__img ${service.smallImage ? 'detail__img--small' : ''}`} src={service.image} alt={service.title} data-reveal />
             <p className="detail__intro" data-reveal>{service.intro}</p>
             {more.about && <p className="detail__about" data-reveal>{more.about}</p>}
             <h2>What is included</h2>

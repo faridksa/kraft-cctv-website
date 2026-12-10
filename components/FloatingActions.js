@@ -39,7 +39,7 @@ export default function FloatingActions({ business }) {
         {open && (
           <div className="chat" role="dialog" aria-label="Chat on WhatsApp">
             <div className="chat__head">
-              <LogoMark size={38} />
+              <LogoMark size={38} light />
               <div><b>{business.name}</b><small>Replies on WhatsApp</small></div>
               <button type="button" onClick={() => setOpen(false)} aria-label="Close chat"><Icon name="close" size={18} /></button>
             </div>

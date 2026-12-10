@@ -6,7 +6,7 @@ import { telHref, waHref, mapSrc, mapLink } from '@/lib/links';
 
 export const metadata = {
   title: 'Contact Us',
-  description: 'Call or WhatsApp KRAFT CCTV for CCTV, biometric and access control in Mira Road, Bhayandar, Dahisar and Borivali.',
+  description: 'Call or WhatsApp KRAFT Enterprises for CCTV, biometric and access control in Mira Road, Bhayandar, Dahisar and Borivali.',
   alternates: { canonical: '/contact' },
 };
 

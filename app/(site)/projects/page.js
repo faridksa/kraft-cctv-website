@@ -4,7 +4,7 @@ import { getContent } from '@/lib/store';
 
 export const metadata = {
   title: 'Projects & Work Gallery',
-  description: 'Security installations by KRAFT CCTV for societies, offices, shops, schools and warehouses.',
+  description: 'Security installations by KRAFT Enterprises for societies, offices, shops, schools and warehouses.',
   alternates: { canonical: '/projects' },
 };
 

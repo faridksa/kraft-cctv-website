@@ -10,7 +10,7 @@ export default function Footer({ business, services, areas }) {
     <footer className="footer">
       <div className="container footer__grid">
         <div className="footer__brand">
-          <Logo light size={52} />
+          <Logo light />
           <p>{business.legalName}: CCTV, biometric, access control and automatic door solutions, installed and supported by a local team.</p>
           {social.length > 0 && (
             <div className="footer__social">

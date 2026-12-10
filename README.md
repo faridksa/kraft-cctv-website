@@ -1,4 +1,4 @@
-# KRAFT CCTV website
+# KRAFT Enterprises website
 
 Next.js website, hosted on Vercel. No database and no login: the site is edited on GitHub.
 

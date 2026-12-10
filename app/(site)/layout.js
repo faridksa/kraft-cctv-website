@@ -25,6 +25,7 @@ export default async function SiteLayout({ children }) {
         telephone: business.phone,
         ...(business.email ? { email: business.email } : {}),
         image: `${business.siteUrl}/images/hero.jpg`,
+        logo: `${business.siteUrl}/images/logo.png`,
         address: { '@type': 'PostalAddress', streetAddress: business.address, addressRegion: 'Maharashtra', addressCountry: 'IN' },
         areaServed: areas.map((a) => a.name),
         sameAs: Object.values(business.social || {}).filter(Boolean),
