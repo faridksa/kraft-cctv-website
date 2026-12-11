@@ -21,7 +21,10 @@ export default function Footer({ business, services, areas }) {
 
         <div>
           <h3>Services</h3>
-          <ul>{services.map((s) => <li key={s.slug}><Link href={`/services/${s.slug}`}>{s.title}</Link></li>)}</ul>
+          <ul>
+            {services.slice(0, 8).map((s) => <li key={s.slug}><Link href={`/services/${s.slug}`}>{s.title}</Link></li>)}
+            <li><Link href="/services">All {services.length} services →</Link></li>
+          </ul>
         </div>
 
         <div>

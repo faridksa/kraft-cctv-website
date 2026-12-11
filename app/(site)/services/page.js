@@ -3,7 +3,7 @@ import { getContent } from '@/lib/store';
 
 export const metadata = {
   title: 'Security Services',
-  description: 'CCTV, biometric, access control, automatic doors, smart homes, intercom, POS and KOT, IT infrastructure, service and AMC.',
+  description: 'CCTV, biometric, access control, automatic doors, fire alarm, smart homes, intercom, POS, server racks, walkie-talkies, IT and AMC.',
   alternates: { canonical: '/services' },
 };
 

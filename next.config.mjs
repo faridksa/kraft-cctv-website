@@ -11,7 +11,9 @@ const nextConfig = {
   poweredByHeader: false,
   turbopack: { root: import.meta.dirname },
   async redirects() {
-    return [{ source: '/services/dvr-nvr-remote-monitoring', destination: '/services/cctv-camera-installation', permanent: true }];
+    return [{ source: '/services/dvr-nvr-remote-monitoring', destination: '/services/cctv-camera-installation', permanent: true },
+      { source: '/services/pos-kot-systems', destination: '/services/pos-systems', permanent: true },
+      { source: '/services/fittings-accessories', destination: '/services', permanent: false }];
   },
   async headers() {
     return [
